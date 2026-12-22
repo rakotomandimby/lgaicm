@@ -57,7 +57,7 @@ Subcommands:
 Environment:
   GOOGLEAI_API_KEY                Required.
   GOOGLEAI_PROJECT_ID             Required.
-  LGAICM_MODEL                    Default: gemini-4-hydrogen
+  LGAICM_MODEL                    Default: gemini-helium
   LGAICM_API_URL                  Default:
                                   https://aiplatform.googleapis.com/v1/projects/<GOOGLEAI_PROJECT_ID>/locations/global/publishers/google/models
                                   This is treated as the BASE Vertex AI endpoint. lgaicm always
@@ -419,7 +419,7 @@ suggest_cmd() {
   git_require_staged_changes
 
   local PROJECT_ID="$GOOGLEAI_PROJECT_ID"
-  local MODEL="${LGAICM_MODEL:-gemini-4-hydrogen}"
+  local MODEL="${LGAICM_MODEL:-gemini-helium}"
   local API_URL="${LGAICM_API_URL:-https://aiplatform.googleapis.com/v1/projects/${PROJECT_ID}/locations/global/publishers/google/models}"
   local CURL_TIMEOUT
   CURL_TIMEOUT="$(parse_positive_int "${LGAICM_CURL_TIMEOUT:-}" 45)"
